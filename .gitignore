@@ -1,0 +1,11 @@
+# created by pytest, not source code
+.pytest_cache 
+
+#created by pytest
+__pycache__
+
+# python environment
+.venv
+
+# failure capture folder
+test-results
