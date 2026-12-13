@@ -8,7 +8,7 @@ jobs:
   playwright-tests:
     runs-on: ubuntu-latest
     steps:
-      - uses: actiona/checkout@v7
+      - uses: actions/checkout@v7
         with:
           python-version: "3.13"
 
